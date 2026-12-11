@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-display: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-burgundy: #481522;
+  --color-wine: #5B1728;
+  --color-antique-gold: #C5A15A;
+  --color-bright-gold: #D9AE54;
+  --color-parchment: #F3EBDD;
+  --color-cream: #FFF5E4;
+  --color-forest: #263D30;
+  --color-dark-brown: #39241B;
+}
+
+@layer base {
+  :root {
+    --bg-primary: #F3EBDD;
+    --bg-elevated: #FFF5E4;
+    --bg-card: #EFE4D2;
+    --bg-heritage: #481522;
+    --bg-heritage-mid: #5B1728;
+    --bg-forest: #263D30;
+    --text-primary: #39241B;
+    --text-secondary: rgba(57, 36, 27, 0.8);
+    --text-muted: rgba(57, 36, 27, 0.58);
+    --text-on-heritage: #FFF5E4;
+    --border-subtle: rgba(197, 161, 90, 0.45);
+    --border-strong: rgba(217, 174, 84, 0.75);
+    --accent-gold: #C5A15A;
+    --accent-bright-gold: #D9AE54;
+    --accent-burgundy: #481522;
+    --accent-forest: #263D30;
+    --btn-primary-bg: #D9AE54;
+    --btn-primary-text: #39241B;
+    --color-success: #263D30;
+    --color-error: #8B2635;
+    --shadow-soft: 0 12px 28px -10px rgba(72, 21, 34, 0.18);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image:
+      radial-gradient(circle at 15% 15%, rgba(197, 161, 90, 0.1) 0%, transparent 42%),
+      radial-gradient(circle at 85% 80%, rgba(72, 21, 34, 0.06) 0%, transparent 45%);
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.heritage-frame {
+  border: 1.5px solid var(--accent-gold);
+  box-shadow: inset 0 0 0 3px rgba(197, 161, 90, 0.18);
+}
+
+.parchment-panel {
+  background-color: var(--bg-primary);
+  background-image: radial-gradient(rgba(197, 161, 90, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.brocade-texture {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(217, 174, 84, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 80% 75%, rgba(197, 161, 90, 0.08) 0%, transparent 50%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(197, 161, 90, 0.025) 0px,
+      rgba(197, 161, 90, 0.025) 1px,
+      transparent 1px,
+      transparent 18px
+    );
+}
+
+@keyframes sparkleTwinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+.animate-sparkle {
+  animation: sparkleTwinkle 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sparkle {
+    animation: none;
+  }
+}

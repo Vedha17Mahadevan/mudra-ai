@@ -1,0 +1,2 @@
+scope,class_1,image_1,class_2,image_2,hamming_distance
+# Pending execution: Python & imagehash not available in current environment. Run: python scripts/audit_dataset_quality.py

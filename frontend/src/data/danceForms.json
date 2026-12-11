@@ -1,0 +1,34 @@
+[
+  {
+    "id": "bharatanatyam",
+    "name": "Bharatanatyam",
+    "region": "Tamil Nadu · Classical Tradition",
+    "available": true,
+    "image": "/images/Bharatanatyam.png",
+    "introduction": "Rooted in the temple and court traditions of Tamil Nadu, Bharatanatyam is celebrated for its geometric precision, rhythmic footwork (nritta), and expressive storytelling (abhinaya). Drawing upon the Natya Shastra and Abhinaya Darpana, it weaves together sculpture-like postures, mudras, and musicality."
+  },
+  {
+    "id": "mohiniyattam",
+    "name": "Mohiniyattam",
+    "region": "Kerala · Classical Tradition",
+    "available": false,
+    "image": "/images/Mohiniyattam.png",
+    "introduction": "Originating in Kerala, Mohiniyattam is known for its graceful, swaying torso movements (andolika) and fluid transitions inspired by palm fronds and gentle waves. Performed with lyrical restraint, it emphasises subtle facial expression and delicate hand gestures."
+  },
+  {
+    "id": "kuchipudi",
+    "name": "Kuchipudi",
+    "region": "Andhra Pradesh · Classical Tradition",
+    "available": false,
+    "image": "/images/Kuchipudi.png",
+    "introduction": "Emerging from the village traditions of Andhra Pradesh, Kuchipudi blends brisk rhythmic footwork with theatrical dance-drama. Its repertoire balances spirited movement, expressive abhinaya, and narrativecharacterisation."
+  },
+  {
+    "id": "odissi",
+    "name": "Odissi",
+    "region": "Odisha · Classical Tradition",
+    "available": false,
+    "image": "/images/Odissi.png",
+    "introduction": "Hailing from Odisha, Odissi is distinguished by its lyrical tribhangi (three-bend) posture and grounded chowka stance. Inspired by temple sculpture, it pairs sinuous upper-body movement with intricate mudras and devotional poetry."
+  }
+]

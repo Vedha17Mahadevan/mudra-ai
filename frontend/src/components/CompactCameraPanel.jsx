@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Camera, CameraOff, RotateCcw, AlertCircle, Hand } from 'lucide-react';
 
-const API_BASE = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/$/, '');
+const API_BASE = (import.meta.env.VITE_API_URL || 'https://mudra-ai-pd3h.onrender.com').replace(/\/$/, '');
 const API_URL = `${API_BASE}/predict`;
 const CAPTURE_INTERVAL_MS = 220;
 const CALIBRATION_FRAMES = 1;
@@ -349,13 +349,12 @@ export default function CompactCameraPanel({
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#C5A15A]/40 bg-[#263D30] px-4 py-3 text-[#FFF5E4]">
           <div className="flex items-center gap-2 text-xs font-medium">
             <span
-              className={`h-2 w-2 rounded-full ${
-                !isStreaming
-                  ? 'bg-[#FFF5E4]/40'
-                  : handDetected
+              className={`h-2 w-2 rounded-full ${!isStreaming
+                ? 'bg-[#FFF5E4]/40'
+                : handDetected
                   ? 'bg-[#6EE7B7]'
                   : 'bg-[#D9AE54]'
-              }`}
+                }`}
             />
             {!isStreaming ? 'Camera idle' : handDetected ? 'Hand Detected' : 'No hand detected'}
           </div>

@@ -2,7 +2,8 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Camera, CameraOff, Hand, AlertCircle, Activity } from 'lucide-react';
 import { KolamDivider } from './Motifs';
 
-const API_URL = 'http://localhost:8000/predict';
+const API_BASE = (import.meta.env.VITE_API_URL || 'https://mudra-ai-pd3h.onrender.com').replace(/\/$/, '');
+const API_URL = `${API_BASE}/predict`;
 const CAPTURE_INTERVAL_MS = 350;
 const CONFIDENCE_THRESHOLD = 0.45;
 const SMOOTHING_WINDOW = 5;
@@ -135,7 +136,7 @@ export default function RecognitionPlayground() {
         updateSmoothedPrediction(null, 0);
       }
     } catch (err) {
-      setError('Cannot reach recognition backend at localhost:8000. Ensure FastAPI is running.');
+      setError(`Cannot reach recognition backend at ${API_BASE}. Check the backend connection.`);
     } finally {
       inFlightRef.current = false;
     }
@@ -236,19 +237,18 @@ export default function RecognitionPlayground() {
             <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border-subtle)] px-5 py-4">
               <div className="flex items-center gap-2 text-xs font-medium text-[var(--text-secondary)]">
                 <span
-                  className={`h-2 w-2 rounded-full ${
-                    !isStreaming
-                      ? 'bg-[var(--text-muted)]'
-                      : handDetected
+                  className={`h-2 w-2 rounded-full ${!isStreaming
+                    ? 'bg-[var(--text-muted)]'
+                    : handDetected
                       ? 'bg-[var(--color-success)]'
                       : 'bg-[var(--accent-terracotta)]'
-                  }`}
+                    }`}
                 />
                 {!isStreaming
                   ? 'Camera idle'
                   : handDetected
-                  ? `Hand detected (${handedness || 'Unknown'})`
-                  : 'No hand detected'}
+                    ? `Hand detected (${handedness || 'Unknown'})`
+                    : 'No hand detected'}
               </div>
 
               <div className="flex items-center gap-3">
@@ -299,8 +299,8 @@ export default function RecognitionPlayground() {
                 {!isStreaming
                   ? '—'
                   : !handDetected
-                  ? 'Show hand to camera'
-                  : stableMudra || 'Hold gesture steady...'}
+                    ? 'Show hand to camera'
+                    : stableMudra || 'Hold gesture steady...'}
               </p>
               <p className="mt-1.5 text-xs text-[var(--text-secondary)]">
                 Confidence:{' '}

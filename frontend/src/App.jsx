@@ -7,8 +7,10 @@ import BharatanatyamPage from './components/BharatanatyamPage';
 import MudraLibraryPage from './components/MudraLibraryPage';
 import MudraDetailPage from './components/MudraDetailPage';
 import IdentifyMudraPanel from './components/IdentifyMudraPanel';
+import SplashScreen from './components/SplashScreen';
 
 export default function App() {
+  const [showSplash, setShowSplash] = useState(true);
   const [activePage, setActivePage] = useState('home');
   const [selectedMudra, setSelectedMudra] = useState(null);
 
@@ -28,6 +30,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      {showSplash && <SplashScreen onFinish={() => setShowSplash(false)} />}
       <HeritageNavbar activePage={activePage} onNavigate={handleNavigate} />
       <main className="flex-1">
         {activePage === 'home' && <HomePage onNavigate={handleNavigate} />}

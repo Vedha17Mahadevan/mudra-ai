@@ -106,11 +106,12 @@ export default function HeritageFooter({ onNavigate }) {
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[35fr_18fr_47fr]">
             {/* COLUMN 1: MUDRA (35%) */}
             <div>
-              <div className="flex items-center gap-2 text-[#C5A15A]">
-                <LotusDecoration className="h-5 w-5" />
-                <span className="font-display text-xl font-semibold tracking-[0.16em] uppercase">
-                  MUDRA
-                </span>
+              <div className="flex items-center">
+                <img
+                  src="/images/logo side.png"
+                  alt="Mudra"
+                  className="h-10 w-auto object-contain"
+                />
               </div>
               <p className="mt-2 max-w-sm text-xs leading-relaxed text-[#FFF5E4]/80">
                 Celebrating Indian classical dance through cultural knowledge and technology.

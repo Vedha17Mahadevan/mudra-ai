@@ -49,10 +49,11 @@ export default function HeritageNavbar({ activePage, onNavigate }) {
           onClick={() => handleSelect({ page: 'home' })}
           className="group flex items-center gap-3 text-[var(--accent-bright-gold)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-gold)] rounded-md"
         >
-          <LotusMark className="h-8 w-8 text-[var(--accent-bright-gold)] transition-transform duration-300 group-hover:scale-105" />
-          <span className="font-display text-2xl font-semibold tracking-[0.14em] uppercase">
-            MUDRA
-          </span>
+          <img
+            src="/images/logo side.png"
+            alt="Mudra"
+            className="h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+          />
         </button>
 
         <div className="hidden items-center gap-8 md:flex">

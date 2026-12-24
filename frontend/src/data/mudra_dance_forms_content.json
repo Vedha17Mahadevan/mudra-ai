@@ -1,0 +1,374 @@
+{
+  "title": "Mudra — Discover the Eight Indian Classical Dance Forms",
+  "version": "1.0",
+  "purpose": "Editorial content source and image-slot plan for the Explore Dance Forms section.",
+  "page": {
+    "heading": "Discover Indian Classical Dance",
+    "subtitle": "Eight Traditions. One Living Heritage.",
+    "intro": "Explore eight Indian classical dance traditions, each shaped by its own region, history, movement vocabulary, music, costume and storytelling practices.",
+    "overview": "Show eight visual cards with image, name, region and short introduction. Each card opens its own detailed page.",
+    "detail_sections": [
+      "At a glance: region and introduction",
+      "Origins and historical development",
+      "Movement, technique and core concepts",
+      "Costume and ornaments",
+      "Music and instruments",
+      "Themes and storytelling",
+      "Traditional performance contexts",
+      "Evolution into modern stage practice",
+      "What makes this form distinctive"
+    ],
+    "navigation": "Use breadcrumbs and a clear return link to Explore Dance Forms. Preserve existing Mudra navigation and other pages."
+  },
+  "forms": [
+    {
+      "id": "bharatanatyam",
+      "name": "Bharatanatyam",
+      "region": "Tamil Nadu",
+      "intro": "Bharatanatyam is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Temple, court and hereditary Sadir/Dasi Attam traditions; twentieth-century revival and reconstruction included E. Krishna Iyer and Rukmini Devi Arundale. Avoid a single-origin narrative.",
+      "movement_technique": "Araimandi, adavus, nritta, nritya, natya, rhythmic precision and expressive abhinaya; vocabulary varies by bani and school.",
+      "costume_ornaments": "Pleated sari-style costume, temple jewellery, waist belt, head ornaments, flowers and salangai/ankle bells.",
+      "music_instruments": "Carnatic music; mridangam, nattuvangam, violin, flute, veena and tambura/tanpura.",
+      "themes_storytelling": "Shiva, Krishna, Vishnu, Devi, Ramayana, Mahabharata, devotional poetry, padams and javalis.",
+      "performance_context": "Historically temple and court contexts; today sabhas, theatres, festivals and institutions.",
+      "modern_evolution": "Public revival, institutional teaching, new choreography and contemporary themes while retaining technique.",
+      "distinctive_identity": "Rhythmic footwork, geometric precision, sculptural lines and expressive storytelling.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    },
+    {
+      "id": "kathak",
+      "name": "Kathak",
+      "region": "North India",
+      "intro": "Kathak is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Associated with kathakar storytellers; shaped by devotional, temple, community and court contexts. Gharanas include Lucknow, Jaipur and Banaras, each with distinct emphases.",
+      "movement_technique": "Tatkar footwork, chakkars, tukras, todas, parans, tihai, improvisation, abhinaya and musical dialogue.",
+      "costume_ornaments": "Lehenga-choli or anarkali styles; angarkha, kurta, churidar or dhoti styles; ghungroos. Costumes vary by gharana and production.",
+      "music_instruments": "Hindustani music; tabla, pakhawaj, sarangi, harmonium, sitar, sarod and bansuri, depending on repertoire.",
+      "themes_storytelling": "Krishna-Radha, devotional literature, thumri, nayika-bhava, gat-bhav and abstract rhythmic compositions.",
+      "performance_context": "Storytelling and community/temple contexts, later courts; now solo and group recitals, festivals and institutions.",
+      "modern_evolution": "Modern solo recitals, choreographic works and collaborations alongside gharana-based pedagogy.",
+      "distinctive_identity": "Articulate footwork, spins, rhythmic improvisation and expressive storytelling.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    },
+    {
+      "id": "kathakali",
+      "name": "Kathakali",
+      "region": "Kerala",
+      "intro": "Kathakali is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Developed through Kerala performance traditions including Krishnattam and Ramanattam; shaped over time. Kerala Kalamandalam and Vallathol were important to twentieth-century preservation and dissemination.",
+      "movement_technique": "Codified hand gestures, controlled eye movement, facial expression, body positions, rhythmic movement and dramatic characterisation.",
+      "costume_ornaments": "Layered skirts, structured jackets, large headgear and elaborate make-up; character types include Pacha, Kathi, Kari, Minukku and Thadi; chutti is the white facial border.",
+      "music_instruments": "Vocal narration and chenda, maddalam, chengila, ilathalam and sometimes idakka.",
+      "themes_storytelling": "Ramayana, Mahabharata and Puranic stories, gods, heroes, antiheroes and moral conflict.",
+      "performance_context": "Temple precincts, palace/court and arranged spaces; historically extended performances, now also shorter theatre presentations.",
+      "modern_evolution": "Institutional training, repertory companies, touring and shorter excerpts coexist with traditional long-form practice.",
+      "distinctive_identity": "Elaborate character codes, make-up, costume, facial control and epic dance-theatre.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    },
+    {
+      "id": "kuchipudi",
+      "name": "Kuchipudi",
+      "region": "Andhra Pradesh; associated with Kuchipudi village",
+      "intro": "Kuchipudi is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Associated with Telugu Bhagavata performance traditions. Siddhendra Yogi and Bhama Kalapam are central to traditional accounts; distinguish tradition from settled documentary history.",
+      "movement_technique": "Fluid movement, rhythmic passages, abhinaya, character portrayal and dance-drama; Tarangam on a brass plate is a well-known item, not universal.",
+      "costume_ornaments": "Stitched sari-style stage costume, pleated fan, jewellery and hair ornaments; designs vary by production.",
+      "music_instruments": "Carnatic music; mridangam, violin, flute, veena, tambura/tanpura and nattuvangam.",
+      "themes_storytelling": "Krishna, Satyabhama, Bhama Kalapam, devotional, mythological and Telugu/Sanskrit literary themes.",
+      "performance_context": "Village and temple-linked dance-drama and Bhagavata contexts; today solo recitals, group productions and festivals.",
+      "modern_evolution": "Expanded from dance-drama to solo and group stage formats, with contemporary choreography.",
+      "distinctive_identity": "Blend of dance and drama, fluid expressiveness, rhythmic agility and Tarangam.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    },
+    {
+      "id": "odissi",
+      "name": "Odissi",
+      "region": "Odisha",
+      "intro": "Odissi is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Connected with Mahari and Gotipua traditions and temple sculpture; modern stage form reconstructed by several twentieth-century gurus including Kelucharan Mohapatra, Pankaj Charan Das and Deba Prasad Das.",
+      "movement_technique": "Chowka, Tribhanga, torso articulation, fluid transitions, rhythmic footwork, sculptural poses and abhinaya.",
+      "costume_ornaments": "Odisha silk, silver filigree jewellery, waist belt and Tahiya head ornament; details vary by school.",
+      "music_instruments": "Odissi music; mardala, flute, violin and manjira. Do not simply label its music Carnatic or Hindustani.",
+      "themes_storytelling": "Jagannath devotion, Gita Govinda, Radha-Krishna, Shiva and other devotional/literary themes.",
+      "performance_context": "Temple/devotional histories and Gotipua contexts; now theatres, festivals and cultural institutions.",
+      "modern_evolution": "Twentieth-century reconstruction and pedagogy; contemporary themes alongside established movement vocabulary.",
+      "distinctive_identity": "Chowka, Tribhanga, lyrical torso movement, sculptural quality and Odissi music.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    },
+    {
+      "id": "manipuri",
+      "name": "Manipuri",
+      "region": "Manipur",
+      "intro": "Manipuri is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Draws on Lai Haraoba and Vaishnavite devotional developments, especially Ras Leela; King Bhagyachandra is traditionally associated with shaping Ras Leela.",
+      "movement_technique": "Rounded, soft, continuous movement, controlled footwork; Pung Cholom features dancing while playing the pung drum.",
+      "costume_ornaments": "Ras Leela women's costume includes the cylindrical Kumil skirt and veil; men's costumes vary by role. Do not generalise this costume to all forms.",
+      "music_instruments": "Pung, kartal/cymbals, flute and devotional singing.",
+      "themes_storytelling": "Radha-Krishna Ras Leela, Lai Haraoba and community/ritual themes.",
+      "performance_context": "Ritual, community and devotional settings in Manipur; also modern theatres and cultural institutions.",
+      "modern_evolution": "Institutional teaching and stage presentation expanded national/international reach while ritual forms remain important.",
+      "distinctive_identity": "Flowing rounded movement, devotional Ras Leela, Kumil costume and Pung Cholom.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    },
+    {
+      "id": "mohiniyattam",
+      "name": "Mohiniyattam",
+      "region": "Kerala",
+      "intro": "Mohiniyattam is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Name is associated with Mohini, but history is more complex than a direct mythological origin. Developed through Kerala temple and court cultures; Swathi Thirunal and twentieth-century revival including Vallathol/Kalamandalam are relevant.",
+      "movement_technique": "Lasya, gentle swaying, circular movement, soft footwork, expressive eyes and subtle abhinaya; not simply slow.",
+      "costume_ornaments": "White/off-white kasavu costume with gold border, gold-toned jewellery, side bun and jasmine; variations exist.",
+      "music_instruments": "Vocal music; mridangam, edakka, veena, violin and flute. Sopana and Carnatic influences may occur; ensembles vary.",
+      "themes_storytelling": "Devotion, love, nayika-bhava, mythology and literary poetry.",
+      "performance_context": "Temple and courtly cultural settings; now solo recitals, festivals and theatres.",
+      "modern_evolution": "Twentieth-century revival, institutional teaching and contemporary choreography.",
+      "distinctive_identity": "Lasya-oriented movement, gentle circular sway, subtle expression and white-gold visual identity.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    },
+    {
+      "id": "sattriya",
+      "name": "Sattriya",
+      "region": "Assam",
+      "intro": "Sattriya is a distinctive Indian classical dance tradition shaped by its regional cultural, musical and performance history.",
+      "history": "Associated with the fifteenth/sixteenth-century Neo-Vaishnavite movement of Srimanta Sankardev and Madhavdev; preserved in sattras. Sangeet Natak Akademi recognised it as classical in 2000.",
+      "movement_technique": "Nritta, nritya and natya, codified movement, gestures, rhythmic patterns and dramatic presentation; lineages vary.",
+      "costume_ornaments": "Pat or Muga silk; dhoti, chadar and mekhela-chadar forms depending on role; Assamese jewellery.",
+      "music_instruments": "Khol, bhortal, cymbals, flute and devotional singing; linked with Borgeet and Ankiya Naat/Bhaona.",
+      "themes_storytelling": "Krishna devotion, Bhagavata Purana, Ankiya Naat and Bhaona.",
+      "performance_context": "Sattra monastic and devotional/community settings; now public theatres, festivals and institutions.",
+      "modern_evolution": "Wider public presentation and formal recognition alongside sattra-based practice.",
+      "distinctive_identity": "Neo-Vaishnavite devotional foundation, sattra heritage, Assamese music/textiles and dance-theatre.",
+      "image_slots": [
+        {
+          "key": "movement-technique",
+          "label": "Movement and technique",
+          "visual_brief": "Authentic full-body demonstration of a signature posture, movement or technique; show feet/hands clearly where relevant."
+        },
+        {
+          "key": "costume-ornaments",
+          "label": "Costume and ornaments",
+          "visual_brief": "Accurate form-specific costume, jewellery, hair/head ornaments and ankle bells where relevant."
+        },
+        {
+          "key": "music-instruments",
+          "label": "Music and instruments",
+          "visual_brief": "Authentic accompanying musicians and instruments used by this dance tradition."
+        },
+        {
+          "key": "themes-storytelling",
+          "label": "Themes and storytelling",
+          "visual_brief": "A respectful, culturally accurate narrative or expressive performance scene."
+        },
+        {
+          "key": "performance-context",
+          "label": "Performance traditions",
+          "visual_brief": "A historically or presently appropriate performance setting, clearly captioned as historical or contemporary."
+        }
+      ]
+    }
+  ],
+  "editorial_rules": [
+    "Use the eight forms listed here: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam and Sattriya.",
+    "Historical narratives must distinguish traditional accounts, documented history and modern reconstruction.",
+    "Do not claim every form directly originated from the Natya Shastra or that modern forms are unchanged from antiquity.",
+    "Use qualifiers such as commonly, often and in many traditions because details vary by region, gharana, bani, sattra, school and production.",
+    "Do not invent dates, origins, instruments, costume rules, sources or historical venues.",
+    "Use respectful language and avoid reducing a dance form to costume alone.",
+    "Where additional factual detail is added, verify it against reliable institutional or scholarly sources and provide source references."
+  ],
+  "image_implementation": {
+    "slots_per_form": 5,
+    "slot_policy": "Create five visually distinct image areas on each detailed dance-form page, one for each image_slots entry. Use accurate existing assets if available. Otherwise render polished labelled placeholders with descriptive alt text. Never use an unrelated dance-form image as a substitute.",
+    "layout": "Use a responsive editorial layout: image and text may alternate or use a two-column composition on desktop; stack cleanly on mobile. Images should support the adjacent content, not become a generic gallery.",
+    "captions": "Add short informative captions; distinguish historical reconstruction, contemporary stage performance and illustrative imagery."
+  },
+  "design": {
+    "brand": "Mudra",
+    "palette": "Use the existing Mudra palette and typography: burgundy/wine, warm ivory/parchment, antique gold and restrained forest green accents.",
+    "style": "Elegant editorial cultural-heritage design, generous but controlled spacing, subtle motifs, fine separators, readable typography, authentic imagery.",
+    "avoid": "Do not add heavy ornate frames, busy temple backgrounds, excessive gold, generic stock imagery or unrelated decorative elements."
+  }
+}

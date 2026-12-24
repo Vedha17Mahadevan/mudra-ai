@@ -1,8 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { AlertCircle, ArrowRight, Camera, CheckCircle2, Hand, Volume2, VolumeX } from 'lucide-react';
+import { AlertCircle, ArrowRight, Camera, CheckCircle2, Hand, Scan, Volume2, VolumeX } from 'lucide-react';
 import mudrasData from '../data/mudras.json';
 import { getEmojiForMudra } from '../utils/hastaData';
-import { speakMudraName, stopPronunciation } from '../utils/pronunciation';
+import { playMudraAudio, stopMudraAudio } from '../utils/mudraAudioPlayer';
 import { GoldDivider } from './Ornaments';
 import CompactCameraPanel from './CompactCameraPanel';
 import AllMudraConfidences from './AllMudraConfidences';
@@ -23,7 +23,7 @@ export default function IdentifyMudraPanel({ onSelectMudra, onNavigate }) {
   const [autoPronounce, setAutoPronounce] = useState(true);
   const lastTriggeredRef = useRef(null);
 
-  useEffect(() => () => stopPronunciation(), []);
+  useEffect(() => () => stopMudraAudio(), []);
 
   const matchedMudra = useMemo(() => {
     if (!recState.recognisedMudra) return null;
@@ -45,7 +45,7 @@ export default function IdentifyMudraPanel({ onSelectMudra, onNavigate }) {
     setBadgeMudra(spokenName);
     setFlashActive(true);
     if (autoPronounce) {
-      speakMudraName(spokenName);
+      playMudraAudio(recState.recognisedMudra);
     }
 
     const flashTimer = setTimeout(() => setFlashActive(false), 450);
@@ -82,7 +82,7 @@ export default function IdentifyMudraPanel({ onSelectMudra, onNavigate }) {
     <section
       className="relative px-6 pt-3 pb-8 sm:pt-4 sm:pb-10 lg:px-10"
       style={{
-        backgroundImage: "url('/images/bg3.png')",
+        backgroundImage: "url('/images/bg1.png')",
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
@@ -168,17 +168,66 @@ export default function IdentifyMudraPanel({ onSelectMudra, onNavigate }) {
           {/* RIGHT COLUMN: RECOGNITION RESULTS (42%) */}
           <div className="flex flex-col lg:col-span-5">
             {!recState.isStreaming ? (
-              <div className="heritage-frame flex flex-1 flex-col items-center justify-center rounded-2xl bg-[#FFF5E4] p-7 text-center shadow-[var(--shadow-soft)]">
-                <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#C5A15A]/60 bg-[#F3EBDD] text-[#481522]">
-                  <Camera className="h-5 w-5" />
+              <div className="heritage-frame flex flex-1 flex-col justify-between rounded-2xl bg-[#FFF5E4] p-6 shadow-[var(--shadow-soft)]">
+                <div>
+                  <h2 className="font-serif text-2xl font-semibold text-[#481522]">
+                    Recognise a Mudra
+                  </h2>
+                  <p className="mt-1 text-xs leading-relaxed text-[#39241B]/80 sm:text-sm">
+                    Follow these simple steps to identify your hand gesture.
+                  </p>
+
+                  <div className="mt-5 space-y-4">
+                    <div className="flex items-start gap-3.5">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C5A15A]/60 bg-[#F3EBDD] text-[#481522]">
+                        <Camera className="h-4 w-4" />
+                      </span>
+                      <div>
+                        <h3 className="text-sm font-semibold text-[#481522]">
+                          Step 1 — Start your camera
+                        </h3>
+                        <p className="mt-0.5 text-xs leading-relaxed text-[#39241B]/85">
+                          Allow camera access and position yourself in front of the camera.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3.5">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C5A15A]/60 bg-[#F3EBDD] text-[#481522]">
+                        <Hand className="h-4 w-4" />
+                      </span>
+                      <div>
+                        <h3 className="text-sm font-semibold text-[#481522]">
+                          Step 2 — Show a hand gesture
+                        </h3>
+                        <p className="mt-0.5 text-xs leading-relaxed text-[#39241B]/85">
+                          Make any Bharatanatyam Asamyuta Hasta and keep your hand clearly visible.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3.5">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C5A15A]/60 bg-[#F3EBDD] text-[#481522]">
+                        <Scan className="h-4 w-4" />
+                      </span>
+                      <div>
+                        <h3 className="text-sm font-semibold text-[#481522]">
+                          Step 3 — See the result
+                        </h3>
+                        <p className="mt-0.5 text-xs leading-relaxed text-[#39241B]/85">
+                          Mudra identifies your gesture and displays its name and confidence percentage.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <h2 className="mt-4 font-serif text-2xl font-semibold text-[#481522]">
-                  Ready to Recognise
-                </h2>
-                <p className="mt-2 max-w-sm text-xs leading-relaxed text-[#39241B]/80 sm:text-sm">
-                  Start your camera on the left to begin live hand-landmark detection. All 30
-                  supported Bharatanatyam Asamyutha Hastas can be recognised in real time.
-                </p>
+
+                <div className="mt-5 rounded-xl border border-[#C5A15A]/45 bg-[#F3EBDD]/80 px-4 py-3">
+                  <p className="text-xs leading-relaxed text-[#39241B]/90">
+                    <strong className="font-semibold text-[#481522]">Helpful tip:</strong> Keep your
+                    fingers visible, avoid covering your hand and hold the gesture steady for a moment.
+                  </p>
+                </div>
               </div>
             ) : (
               <div className="heritage-frame flex flex-1 flex-col rounded-2xl bg-[#FFF5E4] p-5 shadow-[var(--shadow-soft)]">

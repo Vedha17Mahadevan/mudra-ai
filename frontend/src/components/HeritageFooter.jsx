@@ -103,7 +103,7 @@ export default function HeritageFooter({ onNavigate }) {
     <footer className="w-full border-t border-[#C5A15A]/45">
       <HeritageBackground variant="burgundy">
         <div className="relative z-10 mx-auto max-w-6xl px-6 py-7 lg:px-8">
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[35fr_18fr_47fr]">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[28fr_16fr_22fr_34fr]">
             {/* COLUMN 1: MUDRA (35%) */}
             <div>
               <div className="flex items-center">
@@ -139,6 +139,15 @@ export default function HeritageFooter({ onNavigate }) {
                 <li>
                   <button
                     type="button"
+                    onClick={() => go('explore-mudras')}
+                    className="hover:text-[#C5A15A]"
+                  >
+                    Explore Mudras
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
                     onClick={() => go('identify')}
                     className="hover:text-[#C5A15A]"
                   >
@@ -148,8 +157,60 @@ export default function HeritageFooter({ onNavigate }) {
               </ul>
             </div>
 
-            {/* COLUMN 3: THE CREATOR (47%) */}
-            <div className="lg:pl-6">
+            {/* COLUMN 3: SUPPORT & INFORMATION */}
+            <div>
+              <h3 className="font-serif text-base font-semibold text-[#C5A15A]">
+                Support &amp; Information
+              </h3>
+              <ul className="mt-2 space-y-1.5 text-xs text-[#FFF5E4]/85">
+                <li>
+                  <button type="button" onClick={() => go('how-to-use')} className="hover:text-[#C5A15A]">
+                    How to Use MUDRA AI
+                  </button>
+                </li>
+                <li>
+                  <button type="button" onClick={() => go('about')} className="hover:text-[#C5A15A]">
+                    About MUDRA AI
+                  </button>
+                </li>
+                <li>
+                  <button type="button" onClick={() => go('privacy-policy')} className="hover:text-[#C5A15A]">
+                    Privacy Policy
+                  </button>
+                </li>
+                <li>
+                  <button type="button" onClick={() => go('ai-models-sources')} className="hover:text-[#C5A15A]">
+                    Technology &amp; Sources
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onNavigate('how-to-use');
+                      setTimeout(() => {
+                        document.getElementById('faqs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      }, 220);
+                    }}
+                    className="hover:text-[#C5A15A]"
+                  >
+                    FAQs
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => go('contact')}
+                    className="hover:text-[#C5A15A]"
+                  >
+                    Contact / Feedback
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            {/* COLUMN 4: THE CREATOR & CONTACT */}
+            <div id="footer-contact" className="scroll-mt-24 lg:pl-4">
               <h3 className="font-serif text-base font-semibold text-[#C5A15A]">The Creator</h3>
               <p className="mt-2 font-display text-sm font-semibold tracking-wider text-[#FFF5E4]">
                 Vedha Mahadevan
@@ -171,7 +232,7 @@ export default function HeritageFooter({ onNavigate }) {
           </div>
 
           <div className="mt-6 flex flex-col items-center justify-between gap-3 border-t border-[#C5A15A]/35 pt-4 text-xs text-[#FFF5E4]/75 sm:flex-row">
-            <p>© 2026 Mudra. All rights reserved.</p>
+            <p>© 2026 MUDRA AI. All rights reserved.</p>
 
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#FFF5E4]/80">
               <span>

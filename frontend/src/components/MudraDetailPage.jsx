@@ -5,6 +5,7 @@ import { formatTraditionalUses, getEmojiForMudra, getHastaForMudra } from '../ut
 import CompactCameraPanel from './CompactCameraPanel';
 import Breadcrumb from './Breadcrumb';
 import PronounceButton from './PronounceButton';
+import ViniyogaModalButton from './ViniyogaModal';
 
 export default function MudraDetailPage({ mudra, onBack, onNavigate }) {
   const [recState, setRecState] = useState({
@@ -30,7 +31,7 @@ export default function MudraDetailPage({ mudra, onBack, onNavigate }) {
   const hastaInfo = useMemo(() => getHastaForMudra(mudra), [mudra]);
   const emoji = useMemo(() => getEmojiForMudra(mudra), [mudra]);
   const displayTitle = hastaInfo?.displayName || mudra.displayName;
-  const pronunciationText = hastaInfo?.pronunciation || 'Content coming soon';
+  const pronunciationText = hastaInfo?.pronunciation || mudra.pronunciation || 'Content coming soon';
   const meaningText = hastaInfo?.meaning || 'Content coming soon';
   const usesText = formatTraditionalUses(hastaInfo?.traditionalUses);
   const positioningText = hastaInfo?.handPositioning || 'Content coming soon';
@@ -85,7 +86,7 @@ export default function MudraDetailPage({ mudra, onBack, onNavigate }) {
     <section
       className="relative min-h-[calc(100vh-140px)] px-6 pt-3 pb-6 sm:pt-4 sm:pb-8 lg:px-10"
       style={{
-        backgroundImage: "url('/images/bg3.png')",
+        backgroundImage: "url('/images/bg1.png')",
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
@@ -130,9 +131,6 @@ export default function MudraDetailPage({ mudra, onBack, onNavigate }) {
                   )}
                   <PronounceButton name={displayTitle} />
                 </div>
-                <p className="mt-0.5 text-[11px] font-medium tracking-wider uppercase text-[#39241B]/60">
-                  Dataset Class: {mudra.datasetLabel}
-                </p>
 
                 <dl className="mt-3.5 space-y-2.5 text-sm">
                   <div>
@@ -152,6 +150,11 @@ export default function MudraDetailPage({ mudra, onBack, onNavigate }) {
                     <dd className="text-[#39241B]/85">{positioningText}</dd>
                   </div>
                 </dl>
+
+                <ViniyogaModalButton
+                  hastaId={mudra.datasetLabel}
+                  hastaName={displayTitle}
+                />
               </div>
             </div>
 

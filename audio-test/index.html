@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mudra | Voice Studio</title>
+    <style>
+      :root {
+        --bg-deep: #22060a;
+        --bg-card: #320b12;
+        --bg-input: #26070c;
+        --gold: #c5a15a;
+        --gold-bright: #e2c27d;
+        --ivory: #fff5e4;
+        --ivory-muted: rgba(255, 245, 228, 0.72);
+        --border: rgba(197, 161, 90, 0.28);
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        background: radial-gradient(circle at top, #3b0d14 0%, var(--bg-deep) 70%);
+        color: var(--ivory);
+        padding: 2rem 1rem;
+      }
+
+      .studio-card {
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      header {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 1.85rem;
+        letter-spacing: 0.04em;
+        color: var(--gold-bright);
+      }
+
+      .subtitle {
+        margin: 0.4rem 0 0;
+        font-size: 0.95rem;
+        color: var(--ivory-muted);
+      }
+
+      .badge {
+        padding: 0.3rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        border: 1px solid var(--border);
+        background: rgba(197, 161, 90, 0.14);
+        color: var(--gold-bright);
+      }
+
+      .field { margin-bottom: 1rem; }
+
+      label {
+        display: block;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 0.35rem;
+      }
+
+      input[type='text'], select, textarea {
+        width: 100%;
+        background: var(--bg-input);
+        color: var(--ivory);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 0.65rem 0.85rem;
+        font-size: 0.92rem;
+        font-family: inherit;
+        outline: none;
+      }
+
+      input[type='text']:focus, select:focus, textarea:focus {
+        border-color: var(--gold-bright);
+      }
+
+      textarea { min-height: 70px; resize: vertical; }
+
+      .row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .variants-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+
+      @media (max-width: 780px) {
+        .row-2, .variants-grid { grid-template-columns: 1fr; }
+      }
+
+      .variant-card {
+        background: var(--bg-input);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.7rem;
+      }
+
+      .variant-card h3 {
+        margin: 0;
+        font-size: 0.95rem;
+        color: var(--gold-bright);
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, #d4af5f 0%, #b58d3d 100%);
+        color: #22060a;
+        border: none;
+        border-radius: 8px;
+        padding: 0.65rem 1rem;
+        font-size: 0.9rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+
+      .btn-secondary {
+        background: rgba(197, 161, 90, 0.14);
+        color: var(--ivory);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 0.45rem 0.8rem;
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .btn-secondary:hover {
+        background: rgba(197, 161, 90, 0.28);
+        border-color: var(--gold-bright);
+      }
+
+      audio { width: 100%; height: 36px; }
+
+      .meta-small {
+        font-size: 0.76rem;
+        color: var(--ivory-muted);
+        word-break: break-word;
+      }
+
+      .error-box {
+        margin-top: 1rem;
+        padding: 0.85rem 1rem;
+        border-radius: 10px;
+        background: rgba(180, 35, 45, 0.22);
+        border: 1px solid rgba(255, 120, 120, 0.45);
+        color: #ffd6d6;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="studio-card">
+      <header>
+        <div>
+          <h1>Mudra | Voice Studio</h1>
+          <p class="subtitle">Compare Hindi, Sanskrit, and phonetic Devanagari inputs for final 'अ' vowel preservation.</p>
+        </div>
+        <span id="statusBadge" class="badge">pending</span>
+      </header>
+
+      <div class="row-2">
+        <div class="field">
+          <label for="mudraSelect">Select Mudra (30 Classes)</label>
+          <select id="mudraSelect"></select>
+        </div>
+        <div class="field">
+          <label for="hindiText">Canonical Hindi Spelling</label>
+          <input id="hindiText" type="text" />
+        </div>
+      </div>
+
+      <div class="row-2">
+        <div class="field">
+          <label for="pronunciationGuide">Hindi Pronunciation Guide</label>
+          <input id="pronunciationGuide" type="text" />
+        </div>
+        <div class="field">
+          <label for="ttsDescription">Voice Description</label>
+          <input id="ttsDescription" type="text" />
+        </div>
+      </div>
+
+      <div id="originalBox" class="field" style="background: var(--bg-input); border: 1px solid var(--border); border-radius: 10px; padding: 0.75rem 1rem;" hidden>
+        <label style="margin-bottom: 0.4rem;">Current Original Recording (<span id="originalFilename"></span>)</label>
+        <audio id="originalAudio" controls></audio>
+      </div>
+
+      <div id="errorBox" class="error-box" hidden></div>
+
+      <section class="variants-grid">
+        <div class="variant-card" data-variant="hindi_base">
+          <h3>1. Canonical Hindi</h3>
+          <div class="field">
+            <label>Spoken Input (Hindi)</label>
+            <input type="text" class="v-input" />
+          </div>
+          <div class="field">
+            <label>Speaker (Hindi)</label>
+            <select class="v-speaker">
+              <option value="Rohit" selected>Rohit</option>
+              <option value="Divya">Divya</option>
+              <option value="Aman">Aman</option>
+              <option value="Rani">Rani</option>
+            </select>
+          </div>
+          <button type="button" class="btn-primary v-gen">Generate</button>
+          <audio class="v-audio" controls hidden></audio>
+          <div class="meta-small v-meta"></div>
+          <button type="button" class="btn-secondary v-approve" hidden>Approve to Library</button>
+        </div>
+
+        <div class="variant-card" data-variant="short_a">
+          <h3>2. Short अ Suffix</h3>
+          <div class="field">
+            <label>Spoken Input (Hindi)</label>
+            <input type="text" class="v-input" />
+          </div>
+          <div class="field">
+            <label>Speaker (Hindi)</label>
+            <select class="v-speaker">
+              <option value="Rohit" selected>Rohit</option>
+              <option value="Divya">Divya</option>
+              <option value="Aman">Aman</option>
+              <option value="Rani">Rani</option>
+            </select>
+          </div>
+          <button type="button" class="btn-primary v-gen">Generate</button>
+          <audio class="v-audio" controls hidden></audio>
+          <div class="meta-small v-meta"></div>
+          <button type="button" class="btn-secondary v-approve" hidden>Approve to Library</button>
+        </div>
+
+        <div class="variant-card" data-variant="syllable_a">
+          <h3>3. Syllable Short अ</h3>
+          <div class="field">
+            <label>Spoken Input (Hindi)</label>
+            <input type="text" class="v-input" />
+          </div>
+          <div class="field">
+            <label>Speaker (Hindi)</label>
+            <select class="v-speaker">
+              <option value="Rohit" selected>Rohit</option>
+              <option value="Divya">Divya</option>
+              <option value="Aman">Aman</option>
+              <option value="Rani">Rani</option>
+            </select>
+          </div>
+          <button type="button" class="btn-primary v-gen">Generate</button>
+          <audio class="v-audio" controls hidden></audio>
+          <div class="meta-small v-meta"></div>
+          <button type="button" class="btn-secondary v-approve" hidden>Approve to Library</button>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      let mudras = [];
+      let currentMudra = null;
+
+      const mudraSelect = document.getElementById('mudraSelect');
+      const hindiText = document.getElementById('hindiText');
+      const pronunciationGuide = document.getElementById('pronunciationGuide');
+      const ttsDescription = document.getElementById('ttsDescription');
+      const statusBadge = document.getElementById('statusBadge');
+      const errorBox = document.getElementById('errorBox');
+
+      function defaultDesc(speaker) {
+        return `${speaker}'s voice is clear, natural, and moderately paced, with expressive classical pronunciation and very little background noise.`;
+      }
+
+      function selectMudra(id) {
+        currentMudra = mudras.find((m) => m.id === id) || mudras[0];
+        if (!currentMudra) return;
+
+        hindiText.value = currentMudra.hindiText || '';
+        pronunciationGuide.value = currentMudra.hindiPronunciation || '';
+        ttsDescription.value = currentMudra.ttsDescription || defaultDesc('Rohit');
+        statusBadge.textContent = currentMudra.status || 'pending';
+
+        const origBox = document.getElementById('originalBox');
+        const origAudio = document.getElementById('originalAudio');
+        const origName = document.getElementById('originalFilename');
+        if (currentMudra.hasGenerated) {
+          origName.textContent = currentMudra.audioFilename;
+          origAudio.src = `/generated/${currentMudra.audioFilename}?t=${Date.now()}`;
+          origBox.hidden = false;
+        } else {
+          origBox.hidden = true;
+        }
+
+        document.querySelectorAll('.variant-card').forEach((card) => {
+          const v = card.dataset.variant;
+          const input = card.querySelector('.v-input');
+          const base = currentMudra.hindiText || '';
+          const guide = currentMudra.hindiPronunciation || base;
+          if (v === 'short_a') {
+            input.value = `${base}अ`;
+          } else if (v === 'syllable_a') {
+            input.value = `${guide}-अ`;
+          } else {
+            input.value = base;
+          }
+          card.querySelector('.v-audio').hidden = true;
+          card.querySelector('.v-approve').hidden = true;
+          card.querySelector('.v-meta').textContent = '';
+        });
+      }
+
+      document.querySelectorAll('.variant-card').forEach((card) => {
+        const variant = card.dataset.variant;
+        const genBtn = card.querySelector('.v-gen');
+        const approveBtn = card.querySelector('.v-approve');
+        const audioEl = card.querySelector('.v-audio');
+        const metaEl = card.querySelector('.v-meta');
+        const inputEl = card.querySelector('.v-input');
+        const speakerEl = card.querySelector('.v-speaker');
+        let lastResult = null;
+
+        genBtn.addEventListener('click', async () => {
+          errorBox.hidden = true;
+          genBtn.disabled = true;
+          const origText = genBtn.textContent;
+          genBtn.textContent = 'Generating...';
+
+          const lang = variant === 'sanskrit' ? 'Sanskrit' : 'Hindi';
+          const speaker = speakerEl.value;
+          const desc = ttsDescription.value.trim() || defaultDesc(speaker);
+
+          try {
+            const res = await fetch('/api/generate', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                text: inputEl.value.trim(),
+                pronunciation_guide: pronunciationGuide.value.trim(),
+                language: lang,
+                speaker,
+                description: desc.replace(/^(Rohit|Aryan|Divya|Aman|Rani)'s/i, `${speaker}'s`),
+                variant: `${currentMudra.id}_${variant}`,
+              }),
+            });
+            const data = await res.json();
+            if (!res.ok) throw new Error(data.detail || 'Generation failed');
+
+            lastResult = data;
+            audioEl.src = data.url;
+            audioEl.hidden = false;
+            approveBtn.hidden = false;
+            metaEl.textContent = `Input: "${data.text}" | ${data.language} (${data.speaker})`;
+            audioEl.play().catch(() => {});
+          } catch (err) {
+            errorBox.textContent = err.message;
+            errorBox.hidden = false;
+          } finally {
+            genBtn.disabled = false;
+            genBtn.textContent = origText;
+          }
+        });
+
+        approveBtn.addEventListener('click', async () => {
+          if (!lastResult || !currentMudra) return;
+          errorBox.hidden = true;
+          try {
+            const res = await fetch('/api/approve', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                id: currentMudra.id,
+                experiment_filename: lastResult.filename,
+                tts_input: lastResult.text,
+                tts_language: lastResult.language,
+                tts_speaker: lastResult.speaker,
+                tts_description: lastResult.description,
+                force: currentMudra.status === 'approved',
+              }),
+            });
+            const data = await res.json();
+            if (!res.ok) throw new Error(data.detail || 'Approval failed');
+            currentMudra.status = 'approved';
+            statusBadge.textContent = 'approved';
+            metaEl.textContent += ' ✓ Approved to generated/';
+          } catch (err) {
+            errorBox.textContent = err.message;
+            errorBox.hidden = false;
+          }
+        });
+      });
+
+      mudraSelect.addEventListener('change', (e) => selectMudra(e.target.value));
+
+      fetch('/api/mudras')
+        .then((r) => r.json())
+        .then((data) => {
+          mudras = data;
+          mudras.forEach((m) => {
+            const opt = document.createElement('option');
+            opt.value = m.id;
+            opt.textContent = `${m.id} — ${m.englishName} (${m.hindiText})`;
+            mudraSelect.appendChild(opt);
+          });
+          const arala = mudras.find((m) => m.id === '7-Arala');
+          mudraSelect.value = arala ? arala.id : mudras[0]?.id;
+          selectMudra(mudraSelect.value);
+        })
+        .catch((err) => {
+          errorBox.textContent = 'Failed to load mudras.json: ' + err.message;
+          errorBox.hidden = false;
+        });
+    </script>
+  </body>
+</html>

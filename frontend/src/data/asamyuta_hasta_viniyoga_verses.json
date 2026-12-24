@@ -1,0 +1,1487 @@
+{
+  "schemaVersion": "2.0.0",
+  "title": "Asamyuta Hasta Viniyoga Verses and Word Meanings",
+  "tradition": "Bharatanatyam — Abhinaya Darpana teaching reference",
+  "count": 28,
+  "displayInstructions": {
+    "versePresentation": "Display the full verse as a compact, continuous poetic passage, preserving its line breaks where supplied.",
+    "wordMeaningInteraction": "Make each term in the verse individually hoverable and tappable. Show its English meaning in a small anchored tooltip/popover near the selected word, then dismiss it on pointer leave, outside click, Escape, or after a short delay. Do not render a permanent word-by-word list.",
+    "layout": "Place the verse inside a compact modal or overlay opened by the page's Explore Viniyoga control. The modal must not reflow or move the underlying Hasta detail page or camera panel."
+  },
+  "editorialNote": "Content and transliterations are transcribed from the user-provided reference. The supplied source contains spelling variants, possible transcription errors and some ambiguous glosses. Preserve source wording for review; do not silently treat the transliteration or English glosses as a critically verified Sanskrit edition. Teacher/Sanskrit review is recommended before publication.",
+  "sourceProvidedByUser": "Pasted text attachment in this conversation: Viniyoga verses and English glosses for 28 Asamyuta Hastas.",
+  "hastas": [
+    {
+      "id": "pataka",
+      "name": "Patāka",
+      "viniyoga": {
+        "verse": "Natyarambhae varivahae vanae vastunishedhanae Kuchastalae nishayamcha nadyam amaramandale Turangae khandanae vayo shayanae gamanodyamae Pratapae cha prasadae cha chandrikayam ghanatapae Kavatapatanae saptavibhaktyarthae tarangakae Vidhi praveshabhavepi samtvae cha angaragakae Atmarthae shapathay chape tushnimbhavnidharshanae Talapatrae cha khetae cha dravyadishparshanae tatha Ashirvadekriyayam cha nrupashreshthasya bhavanay Tatra tatreti vachanay sindhau cha sukrutikramay Sambhodhanae purogepi khadgarupasya dharanae Masae saMvatsarae varshadinae sammarjanaE tatha Evamartheshu yujyante patakahastabhavanaha",
+        "wordMeanings": [
+          {
+            "term": "Natyarambhae",
+            "meaning": "At the beginning of dance"
+          },
+          {
+            "term": "Varivahae",
+            "meaning": "Clouds"
+          },
+          {
+            "term": "Vanae",
+            "meaning": "Forest"
+          },
+          {
+            "term": "Vastunishedhanae",
+            "meaning": "Denial of objects"
+          },
+          {
+            "term": "Kuchastalae",
+            "meaning": "Bosom"
+          },
+          {
+            "term": "Nishayam",
+            "meaning": "Night"
+          },
+          {
+            "term": "Nadyam",
+            "meaning": "River"
+          },
+          {
+            "term": "Amaramandalae",
+            "meaning": "Realm of divinity"
+          },
+          {
+            "term": "Turangae",
+            "meaning": "Horse"
+          },
+          {
+            "term": "Khandanae",
+            "meaning": "Cutting"
+          },
+          {
+            "term": "Vayo",
+            "meaning": "Wind"
+          },
+          {
+            "term": "Shayanae",
+            "meaning": "To sleep"
+          },
+          {
+            "term": "Gamanodyamae",
+            "meaning": "To show one is going"
+          },
+          {
+            "term": "Pratapae",
+            "meaning": "Prowess"
+          },
+          {
+            "term": "Prasadae",
+            "meaning": "Blessing"
+          },
+          {
+            "term": "Chandrikayam",
+            "meaning": "Moonlight"
+          },
+          {
+            "term": "Ghanatapae",
+            "meaning": "Fierce heat"
+          },
+          {
+            "term": "Kavatapatanae",
+            "meaning": "Pushing/opening doors"
+          },
+          {
+            "term": "Saptavibhaktyarthae",
+            "meaning": "Seven case endings"
+          },
+          {
+            "term": "Tarangakae",
+            "meaning": "Ripples"
+          },
+          {
+            "term": "Vidhi",
+            "meaning": "Street"
+          },
+          {
+            "term": "Praveshabhavepi",
+            "meaning": "Entering the lane"
+          },
+          {
+            "term": "Samtvae",
+            "meaning": "Equanimity"
+          },
+          {
+            "term": "Angaragakae",
+            "meaning": "Smearing oneself"
+          },
+          {
+            "term": "Atmarthae",
+            "meaning": "Oneself"
+          },
+          {
+            "term": "Shapathae",
+            "meaning": "Taking an oath"
+          },
+          {
+            "term": "Tushnibhavnidharshanae",
+            "meaning": "Silence"
+          },
+          {
+            "term": "Talapatrae",
+            "meaning": "Palm leaf"
+          },
+          {
+            "term": "Khetae",
+            "meaning": "Shield"
+          },
+          {
+            "term": "Dravyadishparshanae",
+            "meaning": "Touching objects"
+          },
+          {
+            "term": "Ashirvadekriyayam",
+            "meaning": "Act of blessing"
+          },
+          {
+            "term": "Nrupashreshthasya bhavanay",
+            "meaning": "An ideal king"
+          },
+          {
+            "term": "Tatra tatreti vachanay",
+            "meaning": "Saying 'here and there'; indicating location"
+          },
+          {
+            "term": "Sindhau",
+            "meaning": "Sea"
+          },
+          {
+            "term": "Sukrutikramay",
+            "meaning": "Series of meritorious actions"
+          },
+          {
+            "term": "Sambhodhanae",
+            "meaning": "Addressing someone"
+          },
+          {
+            "term": "Purogepi",
+            "meaning": "Stepping forward"
+          },
+          {
+            "term": "Khadgarupasya dharanae",
+            "meaning": "Holding a sword"
+          },
+          {
+            "term": "Masae",
+            "meaning": "Month"
+          },
+          {
+            "term": "Samvatsarae",
+            "meaning": "Year"
+          },
+          {
+            "term": "Varshadinae",
+            "meaning": "A drizzly/rainy day"
+          },
+          {
+            "term": "Sammarjanae",
+            "meaning": "Sweeping with a broom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tripataka",
+      "name": "Tripatāka",
+      "viniyoga": {
+        "verse": "Makutae vrikshabhaveshu vajraE tadharavasavaE ketake kusumaE deepaE vanihjwala vijrambhanaE kapotaE patralekhyayam banarthae parivrtanaE yujyatay tripatakoyam kathito bharatouttamayhi",
+        "wordMeanings": [
+          {
+            "term": "Makutae",
+            "meaning": "Crown"
+          },
+          {
+            "term": "Vriksha bhaveshu",
+            "meaning": "Tree"
+          },
+          {
+            "term": "Vajray",
+            "meaning": "Thunder/thunderbolt"
+          },
+          {
+            "term": "Tadharavasavae",
+            "meaning": "Lord Indra"
+          },
+          {
+            "term": "Ketake kusumae",
+            "meaning": "Ketaki flower"
+          },
+          {
+            "term": "Deepae",
+            "meaning": "Lamp"
+          },
+          {
+            "term": "Vanihjwala vijrambhanae",
+            "meaning": "Fire/flames"
+          },
+          {
+            "term": "Kapotae",
+            "meaning": "Pigeon"
+          },
+          {
+            "term": "Patralekhayam",
+            "meaning": "Writing"
+          },
+          {
+            "term": "Banarthae",
+            "meaning": "Arrow"
+          },
+          {
+            "term": "Parivrtanae",
+            "meaning": "Circular movement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ardhapataka",
+      "name": "Ardhapatāka",
+      "viniyoga": {
+        "verse": "Pallave Palake teerae ubhayoriti vachake krakache churikayam cha dhvaje gopurashringayoho yujyate ardhapatakoyam tattatkarmaprayogake",
+        "wordMeanings": [
+          {
+            "term": "Pallavae",
+            "meaning": "Leaves"
+          },
+          {
+            "term": "Palakae",
+            "meaning": "Board or slab"
+          },
+          {
+            "term": "Teerae",
+            "meaning": "Bank of a river"
+          },
+          {
+            "term": "Ubhayoriti vachakae",
+            "meaning": "Indicating both"
+          },
+          {
+            "term": "Krakachae",
+            "meaning": "Saw blade"
+          },
+          {
+            "term": "Churikayam",
+            "meaning": "Knife"
+          },
+          {
+            "term": "Dhvajae",
+            "meaning": "Banner/flag"
+          },
+          {
+            "term": "Gopura",
+            "meaning": "Tower"
+          },
+          {
+            "term": "Shringayoho",
+            "meaning": "Animal horn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kartarimukha",
+      "name": "Kartarīmukha",
+      "viniyoga": {
+        "verse": "Stripumshayoshtu vishaleshe vipharyasapadepi va luntanenayanante cha marane bhedabhavane vidhudarthe api ekshayavirahe patane tatha latayam yujyate yasthu sa karah kartarimukhaha",
+        "wordMeanings": [
+          {
+            "term": "Stripumshayoshtu vishaleshe",
+            "meaning": "Separation of a couple"
+          },
+          {
+            "term": "Viparyasapdepi va",
+            "meaning": "Opposition"
+          },
+          {
+            "term": "Luntane",
+            "meaning": "To roll"
+          },
+          {
+            "term": "Nayanante cha",
+            "meaning": "Corner of an eye"
+          },
+          {
+            "term": "Marane",
+            "meaning": "Death"
+          },
+          {
+            "term": "Bhedabhavane",
+            "meaning": "Alienating/separation"
+          },
+          {
+            "term": "Vidhudarthe",
+            "meaning": "Lightning"
+          },
+          {
+            "term": "Ekshayavirahe",
+            "meaning": "Separation from the beloved"
+          },
+          {
+            "term": "Patane",
+            "meaning": "Falling"
+          },
+          {
+            "term": "Latayam",
+            "meaning": "Creeper"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mayura",
+      "name": "Mayūra",
+      "viniyoga": {
+        "verse": "Mayurasye latayam cha Shakune Vamane Tatha Alakasyapa nayane Lalatatilakeshu cha Nadhyudhakasya Nikshepe shastravade prasidhake Evamartheshu yujyante mayurakarabhavanah",
+        "wordMeanings": [
+          {
+            "term": "Mayurasye",
+            "meaning": "Peacock"
+          },
+          {
+            "term": "Latayaam",
+            "meaning": "Creeper"
+          },
+          {
+            "term": "Shakune",
+            "meaning": "Bird"
+          },
+          {
+            "term": "Vamane",
+            "meaning": "Vomiting"
+          },
+          {
+            "term": "Alakasyapa",
+            "meaning": "Separating/arranging hair locks"
+          },
+          {
+            "term": "Nayane",
+            "meaning": "Eyes"
+          },
+          {
+            "term": "Lalatatilakeshu",
+            "meaning": "Applying a tilak to the forehead"
+          },
+          {
+            "term": "Nadhyudhakasya Nikshepe",
+            "meaning": "Sprinkling river water"
+          },
+          {
+            "term": "Shastravaade",
+            "meaning": "Discussing the Shastras"
+          },
+          {
+            "term": "Prasidhake",
+            "meaning": "Something famous/renowned"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ardhachandra",
+      "name": "Ardhacandra",
+      "viniyoga": {
+        "verse": "Chandrae krishnashtami Bhaji galahastarthakepi cha Bhallayudhe devatanam-abhishechana-karmani Bhukapatre cha udbhave katyam chintayam atmavachake Dhyane cha prarthane chape anganam sparshane tatha Prakrutanam namaskare ardhachandro niyujyate",
+        "wordMeanings": [
+          {
+            "term": "Chandrae",
+            "meaning": "Moon"
+          },
+          {
+            "term": "Krishnashtami Bhaji",
+            "meaning": "Eighth phase of the waning lunar fortnight"
+          },
+          {
+            "term": "Galahastarthakepi cha",
+            "meaning": "A hand seizing the throat"
+          },
+          {
+            "term": "Bhallayudhe",
+            "meaning": "Spear"
+          },
+          {
+            "term": "Devatanam abhishechana karmani",
+            "meaning": "Consecrating/bathing a deity's image"
+          },
+          {
+            "term": "Bhukapatre",
+            "meaning": "Dining plate"
+          },
+          {
+            "term": "Udbhave",
+            "meaning": "Source or beginning"
+          },
+          {
+            "term": "Katyam",
+            "meaning": "Waist"
+          },
+          {
+            "term": "Chintayam",
+            "meaning": "Worry"
+          },
+          {
+            "term": "Atmavachake",
+            "meaning": "Contemplation"
+          },
+          {
+            "term": "Dhyane",
+            "meaning": "Meditation"
+          },
+          {
+            "term": "Prarthane",
+            "meaning": "Prayer"
+          },
+          {
+            "term": "Anganam sparshane",
+            "meaning": "Touching one's limbs"
+          },
+          {
+            "term": "Prakrutanam namaskare",
+            "meaning": "Greeting ordinary people"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arala",
+      "name": "Arāla",
+      "viniyoga": {
+        "verse": "Vishadhya-amruta paneshu prachanda pavanepicha",
+        "wordMeanings": [
+          {
+            "term": "Vishadhya-amruta paneshu",
+            "meaning": "Drinking poison, nectar, etc."
+          },
+          {
+            "term": "Prachanda pavanepicha",
+            "meaning": "Violent wind"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shukatunda",
+      "name": "Śukatuṇḍa",
+      "viniyoga": {
+        "verse": "Bhaana PrayoogaE KuntharthaE Aalayasya smriTikRAME Marmookthyam ugrabhaveshu shukatundoni yujyate",
+        "wordMeanings": [
+          {
+            "term": "Bhaana Prayoogae",
+            "meaning": "Shooting an arrow"
+          },
+          {
+            "term": "Kuntharthae",
+            "meaning": "Spear"
+          },
+          {
+            "term": "Aalayasya smritikrame",
+            "meaning": "Remembering one's abode"
+          },
+          {
+            "term": "Marmookthyam",
+            "meaning": "Saying mystical/secret things"
+          },
+          {
+            "term": "Ugrabhave",
+            "meaning": "Violent mood"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mushti",
+      "name": "Muṣṭi",
+      "viniyoga": {
+        "verse": "ShtiraE Kachagrahae Daarthyae Vasthvadeenaam cha Dharanae Mallanam Yudha bhavaepi Mushti Hasto Ya Mishyate",
+        "wordMeanings": [
+          {
+            "term": "Shtirae",
+            "meaning": "Steadiness"
+          },
+          {
+            "term": "Kachagrahae",
+            "meaning": "Grasping one's hair"
+          },
+          {
+            "term": "Daarthyae",
+            "meaning": "Courage"
+          },
+          {
+            "term": "Vasthvadeenaam cha Dharanae",
+            "meaning": "Holding objects"
+          },
+          {
+            "term": "Mల్లanam Yudha bhavaepi",
+            "meaning": "Wrestling/fighting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shikhara",
+      "name": "Śikhara",
+      "viniyoga": {
+        "verse": "Madhanae Karmukhae Sthambae Nishchayae Pithrukarmani Oshtae Pravishtaroopae cha Radhanae Prashnabhavanae Lingae Naastheetivachanae Smaranae abhinayantikae Katibhandhakarshanae cha Parirambhavidikramae Gantaninadhae Sikharo yujyate Bharata Dibi",
+        "wordMeanings": [
+          {
+            "term": "Madhanae",
+            "meaning": "God of love"
+          },
+          {
+            "term": "Karmukhae",
+            "meaning": "Bow"
+          },
+          {
+            "term": "Sthambae",
+            "meaning": "Pillar"
+          },
+          {
+            "term": "Nishchayae",
+            "meaning": "Certainty"
+          },
+          {
+            "term": "Pithrukarmani",
+            "meaning": "Offering to ancestors"
+          },
+          {
+            "term": "Oshtae",
+            "meaning": "Lips"
+          },
+          {
+            "term": "Pravishtaroopae",
+            "meaning": "Pouring liquid"
+          },
+          {
+            "term": "Radhanae",
+            "meaning": "Teeth"
+          },
+          {
+            "term": "Prashnabhavanae",
+            "meaning": "Questioning"
+          },
+          {
+            "term": "Lingae",
+            "meaning": "Shiva Lingam"
+          },
+          {
+            "term": "Naastheetivachanae",
+            "meaning": "Denying"
+          },
+          {
+            "term": "Smaranae",
+            "meaning": "Remembrance"
+          },
+          {
+            "term": "Abhinayantikae",
+            "meaning": "Expressing something"
+          },
+          {
+            "term": "Katibhandhakarshanae",
+            "meaning": "Tying around the waist"
+          },
+          {
+            "term": "Parirambhavidikramae",
+            "meaning": "Embrace"
+          },
+          {
+            "term": "Gantaninadhae",
+            "meaning": "Ringing a bell"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kapitta",
+      "name": "Kapittha",
+      "viniyoga": {
+        "verse": "Lakshmyam chA Eva Saraswatyam nataanam Taladharane Godohane api anjane cha Leela kusumadharane Chelaanchaladi grahane Patasyaivaa vaghuntane Dhoopadeepaarchane chAapi Kapitha samprayujyate",
+        "wordMeanings": [
+          {
+            "term": "Lakshmyam",
+            "meaning": "Goddess Lakshmi"
+          },
+          {
+            "term": "Saraswatyam",
+            "meaning": "Goddess Saraswati"
+          },
+          {
+            "term": "Nataanam Taladharane",
+            "meaning": "Playing cymbals"
+          },
+          {
+            "term": "Godohane",
+            "meaning": "Milking cows"
+          },
+          {
+            "term": "Anjane",
+            "meaning": "Applying eyeliner"
+          },
+          {
+            "term": "Leela kusumadharane",
+            "meaning": "Holding flowers"
+          },
+          {
+            "term": "Chelaanchaladi grahane",
+            "meaning": "Gathering the edge of a garment"
+          },
+          {
+            "term": "Patasyaivaa vaghuntane",
+            "meaning": "Draping cloth"
+          },
+          {
+            "term": "Dhoopadeepaarchane",
+            "meaning": "Offering incense and lamps to the Lord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "katakamukha",
+      "name": "Kaṭakāmukha",
+      "viniyoga": {
+        "verse": "Kusumaavachayae muktasradhaamnam dharanae thathaa Sharamadhyaakarshanae cha Nagavallipradhaanake Kasturikaadivastunam peshanae Gandhavasanae Vachanae Drushtibhaavepi yujyathae katakamukha ishyate",
+        "wordMeanings": [
+          {
+            "term": "Kusumaavachayae",
+            "meaning": "Plucking flowers"
+          },
+          {
+            "term": "Muktasradhaamnam dharanae",
+            "meaning": "Arranging/wearing a pearl necklace"
+          },
+          {
+            "term": "Sharamadhyaakarshanae",
+            "meaning": "Drawing an arrow at the centre of the bow"
+          },
+          {
+            "term": "Nagavallipradhaanake",
+            "meaning": "Offering betel leaves"
+          },
+          {
+            "term": "Kasturikaadivastunam peshanae",
+            "meaning": "Grinding musk and other fragrant materials"
+          },
+          {
+            "term": "Gandhavasanae",
+            "meaning": "Fragrance/anointing"
+          },
+          {
+            "term": "Vachanae",
+            "meaning": "Speaking"
+          },
+          {
+            "term": "Drushtibhaavepi",
+            "meaning": "Glancing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "suchi",
+      "name": "Sūcī",
+      "viniyoga": {
+        "verse": "EkaarthaEpei Parabrahma Bhavanaayaam Shateypicha Ravou Nagaryam Lokarthaey Tathaeithi vachaneypicha Yachabdey api thathchabdey Vijanaartheypi Tharjaney Kaashey Shalaakhey vapushey Ascharyey venibhaawaney Chathrey samarthey paanocha Romalyaam berivaadaney Kulaala chakra brahmaney Rataanga mandaley thatha Vivechaney dinaam thecha Soochi hasta prakeerthithaha",
+        "wordMeanings": [
+          {
+            "term": "Eka-artha",
+            "meaning": "Number one"
+          },
+          {
+            "term": "Parabrahma-bhavana",
+            "meaning": "Supreme being/Brahman"
+          },
+          {
+            "term": "Shata",
+            "meaning": "One hundred"
+          },
+          {
+            "term": "Ravi",
+            "meaning": "Sun"
+          },
+          {
+            "term": "Nagaryam",
+            "meaning": "City"
+          },
+          {
+            "term": "Lokaartham",
+            "meaning": "World"
+          },
+          {
+            "term": "Tatha-iti-vachanam",
+            "meaning": "Saying 'like that'"
+          },
+          {
+            "term": "Yat-shabde tat-shabde",
+            "meaning": "Asking 'this?' or 'that?'"
+          },
+          {
+            "term": "Vijana-artha",
+            "meaning": "Solitude"
+          },
+          {
+            "term": "Tharjana",
+            "meaning": "Threatening"
+          },
+          {
+            "term": "Kaarshya",
+            "meaning": "Growing thin"
+          },
+          {
+            "term": "Shalaka",
+            "meaning": "Twig"
+          },
+          {
+            "term": "Vapushi",
+            "meaning": "Body"
+          },
+          {
+            "term": "Aascharya",
+            "meaning": "Astonishment"
+          },
+          {
+            "term": "Venibhavana",
+            "meaning": "Braid of hair"
+          },
+          {
+            "term": "Chatra",
+            "meaning": "Umbrella"
+          },
+          {
+            "term": "Samartha",
+            "meaning": "Capability"
+          },
+          {
+            "term": "Panou",
+            "meaning": "Palm/hand"
+          },
+          {
+            "term": "Romalayam",
+            "meaning": "Line of hair, such as eyebrow"
+          },
+          {
+            "term": "Bherivaadana",
+            "meaning": "Beating a drum"
+          },
+          {
+            "term": "Kulala-chakra-bramana",
+            "meaning": "Potter's wheel"
+          },
+          {
+            "term": "Rathanga-mandala",
+            "meaning": "Chariot wheel"
+          },
+          {
+            "term": "Vivechana",
+            "meaning": "Enquiry"
+          },
+          {
+            "term": "Dina-anta",
+            "meaning": "End of the day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chandrakala",
+      "name": "Candrakalā",
+      "viniyoga": {
+        "verse": "Chandrey mukhecha Pradeshey Thanmathraakaaravasthuni Shivasyamakutey Ganga nadyaam Lakudeypicha Yeshaam chandrakala chaiva Viniyoga vidhiyathey",
+        "wordMeanings": [
+          {
+            "term": "Chandra",
+            "meaning": "Moon"
+          },
+          {
+            "term": "Mukha",
+            "meaning": "Face"
+          },
+          {
+            "term": "Pradesha",
+            "meaning": "Space between the tip of the index finger and thumb"
+          },
+          {
+            "term": "Thanmathraakaaravasthuni",
+            "meaning": "Object of respect"
+          },
+          {
+            "term": "Shivasyamakuta",
+            "meaning": "Shiva's crown"
+          },
+          {
+            "term": "Ganganadyam",
+            "meaning": "River Ganges"
+          },
+          {
+            "term": "Laguda",
+            "meaning": "Weapon/club"
+          }
+        ]
+      }
+    },
+    {
+      "id": "padmakosha",
+      "name": "Padmakośa",
+      "viniyoga": {
+        "verse": "Phalae bilwa kapithaadau Sthrinam cha kucha kumbhayoh Aavartakae kandukae sthaalyaam Bhojanae pushpa korakae Sahakaara phalae pushpavarshae Manjarikaadishu japakusuma bhaavecha Ghantaarupa vidhanakae valmikae Kamalae api Andae padmakosho vidhiyathe",
+        "wordMeanings": [
+          {
+            "term": "Phalae",
+            "meaning": "Fruits"
+          },
+          {
+            "term": "Bilwa kapitha",
+            "meaning": "Wood apple"
+          },
+          {
+            "term": "Sthrinam cha kucha kumbhayoh",
+            "meaning": "Woman's bosom"
+          },
+          {
+            "term": "Aavartae",
+            "meaning": "Circular movement"
+          },
+          {
+            "term": "Kandukae",
+            "meaning": "Ball"
+          },
+          {
+            "term": "Sthaalyam",
+            "meaning": "Bowl"
+          },
+          {
+            "term": "Bhojanae",
+            "meaning": "Food"
+          },
+          {
+            "term": "Pushpa korakae",
+            "meaning": "Flower bud/cluster"
+          },
+          {
+            "term": "Sahkaaraphalae",
+            "meaning": "Mango"
+          },
+          {
+            "term": "Pushpavarshae",
+            "meaning": "Showering flowers"
+          },
+          {
+            "term": "Manjarikadishu",
+            "meaning": "Bunches of flowers"
+          },
+          {
+            "term": "Japakusuma",
+            "meaning": "Hibiscus"
+          },
+          {
+            "term": "Ghantarupa vidhanaka",
+            "meaning": "Bell shape"
+          },
+          {
+            "term": "Valmika",
+            "meaning": "Ant hill"
+          },
+          {
+            "term": "Kamala",
+            "meaning": "Lotus"
+          },
+          {
+            "term": "Anda",
+            "meaning": "Egg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sarpashirsha",
+      "name": "Sarpaśīrṣa",
+      "viniyoga": {
+        "verse": "Chandane Bhujage Mandre Prokshane Poshanadishu Devasyodakadaaneshu aasphale Gajakumbhayoho Bhujasthanetu Mallanaam Yujyate Sarpashirshakaha",
+        "wordMeanings": [
+          {
+            "term": "Chandane",
+            "meaning": "Sandalwood paste"
+          },
+          {
+            "term": "Bhujage",
+            "meaning": "Snake"
+          },
+          {
+            "term": "Mandre",
+            "meaning": "Slow/medium tone"
+          },
+          {
+            "term": "Prokshane",
+            "meaning": "Sprinkling"
+          },
+          {
+            "term": "Poshanadhishu",
+            "meaning": "Caring/nurturing"
+          },
+          {
+            "term": "Devasyodakadaaneshu",
+            "meaning": "Offering sacred water to a deity"
+          },
+          {
+            "term": "Aasphale",
+            "meaning": "Nourishment"
+          },
+          {
+            "term": "Gajakumbhayoho",
+            "meaning": "Elephant's forehead"
+          },
+          {
+            "term": "Bhujastanetu Mallanam",
+            "meaning": "Combative posture of wrestlers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mrigashirsha",
+      "name": "Mṛgaśīrṣa",
+      "viniyoga": {
+        "verse": "Streenamarthe Kapolecha ChaKra Maryadayorapi Bheetyam Vivade Nepathye Aahvaanecha Tripundrake MRugahamukhe Rangavallyaam Paadasamvahanethatha Sarvasammelanekaarye Mandire Chatradharane Sancharecha PRIYAHVANE yujyeta Mrigasiirsakaha",
+        "wordMeanings": [
+          {
+            "term": "Streenamarthe",
+            "meaning": "To show women"
+          },
+          {
+            "term": "Kapolecha",
+            "meaning": "Cheeks"
+          },
+          {
+            "term": "Chakra",
+            "meaning": "Wheel"
+          },
+          {
+            "term": "Maryadayorapi",
+            "meaning": "Respect/limitation"
+          },
+          {
+            "term": "Bheetyam",
+            "meaning": "Fear"
+          },
+          {
+            "term": "Vivade",
+            "meaning": "Argument"
+          },
+          {
+            "term": "Nepathye",
+            "meaning": "Attire/backstage"
+          },
+          {
+            "term": "Aahvaanecha",
+            "meaning": "Calling"
+          },
+          {
+            "term": "Tripundrake",
+            "meaning": "Mark on the forehead"
+          },
+          {
+            "term": "Mrugamukhe",
+            "meaning": "Deer face"
+          },
+          {
+            "term": "Rangavallyaam",
+            "meaning": "Drawing patterns on the floor"
+          },
+          {
+            "term": "Paadasamvahanethatha",
+            "meaning": "Massaging the feet"
+          },
+          {
+            "term": "Sarvasammelanekaarye",
+            "meaning": "Gathering people"
+          },
+          {
+            "term": "Mandire",
+            "meaning": "House/temple"
+          },
+          {
+            "term": "Chatradharane",
+            "meaning": "Holding an umbrella"
+          },
+          {
+            "term": "Sancharecha",
+            "meaning": "Stepping/movement"
+          },
+          {
+            "term": "Priyahvane",
+            "meaning": "Calling a loved one"
+          }
+        ]
+      }
+    },
+    {
+      "id": "simhamukha",
+      "name": "Siṃhamukha",
+      "viniyoga": {
+        "verse": "Home Shashe Gaje Darbhachalane Padmadamini Simhanane Vaidyapaka shodhane Samprayujyate",
+        "wordMeanings": [
+          {
+            "term": "Home",
+            "meaning": "Sacred fire ritual"
+          },
+          {
+            "term": "Shashe",
+            "meaning": "Rabbit"
+          },
+          {
+            "term": "Gaje",
+            "meaning": "Elephant"
+          },
+          {
+            "term": "Darbhachalane",
+            "meaning": "Moving sacred grass"
+          },
+          {
+            "term": "Padmadamini",
+            "meaning": "Lotus garland"
+          },
+          {
+            "term": "Simhanane",
+            "meaning": "Lion's face"
+          },
+          {
+            "term": "Vaidyapaka shodhane",
+            "meaning": "Examining/refining medicinal preparations"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kangula",
+      "name": "Kāṅgula",
+      "viniyoga": {
+        "verse": "Lakuchasya Phale Baalakinkinyam ghantikaarthake Chakore Kramuke Balakuche Kalharake tatha Chaatake Naalikera cha kaangulo yujyate karaha",
+        "wordMeanings": [
+          {
+            "term": "Lakuchasya Phale",
+            "meaning": "Lakucha fruit"
+          },
+          {
+            "term": "Baalakinkinyam",
+            "meaning": "Child's girdle"
+          },
+          {
+            "term": "Ghantikaarthake",
+            "meaning": "Bell"
+          },
+          {
+            "term": "Chakore",
+            "meaning": "Chakora bird"
+          },
+          {
+            "term": "Kramuke",
+            "meaning": "Areca nut"
+          },
+          {
+            "term": "Balakuche",
+            "meaning": "Bosom of a young maiden"
+          },
+          {
+            "term": "Kalharake",
+            "meaning": "Lily flower"
+          },
+          {
+            "term": "Chaatake",
+            "meaning": "Chataka bird"
+          },
+          {
+            "term": "Naalikera",
+            "meaning": "Coconut"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alapadma",
+      "name": "Alapadma",
+      "viniyoga": {
+        "verse": "Vikachaabjae Kapitthadiphalae cha Aavarthakae Kuchae Virahae Mukurae Poorna-chandrae Sowndarya-bhavanae Dhamillae Chandrashalayam Gramae Uddhrata kopayoho Tataakae Shakatae Chakravakae Kalakalaaravae Shlaaganae So alapadmashcha Kirtito Bharatagamae",
+        "wordMeanings": [
+          {
+            "term": "Vikachaabja",
+            "meaning": "Fully blossomed lotus"
+          },
+          {
+            "term": "Kapitthadiphala",
+            "meaning": "Wood apple"
+          },
+          {
+            "term": "Aavarthaka",
+            "meaning": "Circular motion"
+          },
+          {
+            "term": "Kucha",
+            "meaning": "Bosom"
+          },
+          {
+            "term": "Viraha",
+            "meaning": "Separation from a loved one"
+          },
+          {
+            "term": "Mukura",
+            "meaning": "Mirror"
+          },
+          {
+            "term": "Poorna-chandra",
+            "meaning": "Full moon"
+          },
+          {
+            "term": "Sowndarya-bhavana",
+            "meaning": "Sense of charm/beauty"
+          },
+          {
+            "term": "Dhamilla",
+            "meaning": "Hair braid"
+          },
+          {
+            "term": "Chandra-shaala",
+            "meaning": "Moon pavilion"
+          },
+          {
+            "term": "Grama",
+            "meaning": "Village"
+          },
+          {
+            "term": "Uddhrata-kopa",
+            "meaning": "Great anger"
+          },
+          {
+            "term": "Tataaka",
+            "meaning": "Pond/lake"
+          },
+          {
+            "term": "Shakata",
+            "meaning": "Cart"
+          },
+          {
+            "term": "Chakravaka",
+            "meaning": "Chakravaka bird"
+          },
+          {
+            "term": "Kala-kalarava",
+            "meaning": "Murmuring/chirping sound"
+          },
+          {
+            "term": "Shlaagana",
+            "meaning": "Praise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chatura",
+      "name": "Catura",
+      "viniyoga": {
+        "verse": "Kastooryam kinchidarthae Cha SwarnaE taamrE cha lohakae Aardrae khede rasaaswaDe lochanae varnabhedakae Pramaanae sarasae mandhagamanae shakalikrutae AanaNAe ghruta tailadao yujyatae chaturakaraha",
+        "wordMeanings": [
+          {
+            "term": "Kastooryam",
+            "meaning": "Musk"
+          },
+          {
+            "term": "Kinchidarthe",
+            "meaning": "A small quantity"
+          },
+          {
+            "term": "Swarnae",
+            "meaning": "Gold"
+          },
+          {
+            "term": "Taamrae",
+            "meaning": "Copper"
+          },
+          {
+            "term": "Lohakae",
+            "meaning": "Iron/metal"
+          },
+          {
+            "term": "Aardrae",
+            "meaning": "Dampness"
+          },
+          {
+            "term": "Khede",
+            "meaning": "Sadness"
+          },
+          {
+            "term": "Rasaaswade",
+            "meaning": "Taste/pleasure"
+          },
+          {
+            "term": "Lochanae",
+            "meaning": "Eyes"
+          },
+          {
+            "term": "Varnabhedakae",
+            "meaning": "Differentiation of colour"
+          },
+          {
+            "term": "Pramaanae",
+            "meaning": "Measure/vow"
+          },
+          {
+            "term": "Sarasae",
+            "meaning": "Romance/enjoyment"
+          },
+          {
+            "term": "Mandagamanae",
+            "meaning": "Slow gait"
+          },
+          {
+            "term": "Shakalikrutae",
+            "meaning": "Breaking/dividing"
+          },
+          {
+            "term": "Aananae",
+            "meaning": "Face"
+          },
+          {
+            "term": "Ghruta",
+            "meaning": "Ghee"
+          },
+          {
+            "term": "Tailadao",
+            "meaning": "Oil"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bhramara",
+      "name": "Bhramara",
+      "viniyoga": {
+        "verse": "Bhramarecha shukae PakshAE Saarasae Kokiladishu bhramarakhyascha Hastoyam Keerthitho Bharatagamae",
+        "wordMeanings": [
+          {
+            "term": "Bhramarecha",
+            "meaning": "Bee"
+          },
+          {
+            "term": "Shukae",
+            "meaning": "Parrot"
+          },
+          {
+            "term": "Pakshae",
+            "meaning": "Wing"
+          },
+          {
+            "term": "Saarasae",
+            "meaning": "Heron"
+          },
+          {
+            "term": "Kokiladishu",
+            "meaning": "Cuckoo and similar birds"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamsasya",
+      "name": "Haṃsāsya",
+      "viniyoga": {
+        "verse": "Mangalyasutrabandhecha upadesha Vinishchayae Romanchae mouktikadoucha DEEPAVARTIPRASARANAE Nikashae mallikadou cha ChitraE tallekhane tatha damshecha jalabhandhe hamsasyo ujyate karaha",
+        "wordMeanings": [
+          {
+            "term": "Mangalyasutrabandhecha",
+            "meaning": "Tying the auspicious marriage thread"
+          },
+          {
+            "term": "Upadesha",
+            "meaning": "Instruction/advice"
+          },
+          {
+            "term": "Vinishchayae",
+            "meaning": "Decision/confirmation"
+          },
+          {
+            "term": "Romanchae",
+            "meaning": "Thrill/horripilation"
+          },
+          {
+            "term": "Mouktikadoucha",
+            "meaning": "Pearls/precious stones"
+          },
+          {
+            "term": "Deepavartiprasarane",
+            "meaning": "Spreading a lamp wick/lighting a lamp"
+          },
+          {
+            "term": "Nikashe",
+            "meaning": "Touchstone/polishing"
+          },
+          {
+            "term": "Mallikadou",
+            "meaning": "Jasmine and similar flowers"
+          },
+          {
+            "term": "Chitrae tallekhane",
+            "meaning": "Drawing a picture"
+          },
+          {
+            "term": "Damshecha",
+            "meaning": "Sting"
+          },
+          {
+            "term": "Jalabhandhe",
+            "meaning": "Impeding the current of water"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamsapaksha",
+      "name": "Haṃsapakṣa",
+      "viniyoga": {
+        "verse": "Shatsankhyayaam Setubandhe Nakharakankhanethatha Vidhane Hamsapakshoyam Keertito Bharatagame",
+        "wordMeanings": [
+          {
+            "term": "Shatsankhyayaam",
+            "meaning": "Number six"
+          },
+          {
+            "term": "Setubandhe",
+            "meaning": "Building a bridge"
+          },
+          {
+            "term": "Nakharakankhanethatha",
+            "meaning": "Engraving with nails"
+          },
+          {
+            "term": "Vidhane",
+            "meaning": "Enclosing/arrangement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "samdamsha",
+      "name": "Saṃdaṃśa",
+      "viniyoga": {
+        "verse": "Udare Balidanecha Vranae Keetae Mahabhaye Archane Panchavakravye Samdamshakyobhidheeyate",
+        "wordMeanings": [
+          {
+            "term": "Udare",
+            "meaning": "Stomach/abdomen"
+          },
+          {
+            "term": "Balidanecha",
+            "meaning": "Sacrificial offering"
+          },
+          {
+            "term": "Vranae",
+            "meaning": "Wound/injury"
+          },
+          {
+            "term": "Keetae",
+            "meaning": "Insect"
+          },
+          {
+            "term": "Mahabhaye",
+            "meaning": "Great fear"
+          },
+          {
+            "term": "Archane",
+            "meaning": "Worship/offering"
+          },
+          {
+            "term": "Panchavakravye",
+            "meaning": "Number five"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mukula",
+      "name": "Mukula",
+      "viniyoga": {
+        "verse": "Kumudae bhojanae Panchabanae mudradi dharanae Nabhao cha kadalipushpae Yujyathae mukula karaha",
+        "wordMeanings": [
+          {
+            "term": "Kumudae",
+            "meaning": "Water lily/flower"
+          },
+          {
+            "term": "Bhojanae",
+            "meaning": "Eating"
+          },
+          {
+            "term": "Panchabanae",
+            "meaning": "Kāma with five arrows"
+          },
+          {
+            "term": "Mudradi dharanae",
+            "meaning": "Wearing/applying ritual marks"
+          },
+          {
+            "term": "Nabhao",
+            "meaning": "Navel"
+          },
+          {
+            "term": "Kadalipushpae",
+            "meaning": "Banana flower"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tamrachuda",
+      "name": "Tāmracūḍa",
+      "viniyoga": {
+        "verse": "Kukkutadou bakae kaakae Ushtrae vatsae cha lekhanae TaamrachoodaKarakhyasou Keertitou Bharatagame",
+        "wordMeanings": [
+          {
+            "term": "Kukkutadou",
+            "meaning": "Rooster"
+          },
+          {
+            "term": "Bakae",
+            "meaning": "Heron"
+          },
+          {
+            "term": "Kaake",
+            "meaning": "Crow"
+          },
+          {
+            "term": "Ushtrae",
+            "meaning": "Camel"
+          },
+          {
+            "term": "Vatsae",
+            "meaning": "Calf"
+          },
+          {
+            "term": "Lekhanae",
+            "meaning": "Writing/engraving"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trishula",
+      "name": "Triśūla",
+      "viniyoga": {
+        "verse": "Bilwa patrae tritwayuktae Trishoola karaeritaha",
+        "wordMeanings": [
+          {
+            "term": "Bilwa patrae",
+            "meaning": "Bilva leaf"
+          },
+          {
+            "term": "Tritwayuktae",
+            "meaning": "Number three / a group of three"
+          }
+        ]
+      }
+    }
+  ]
+}

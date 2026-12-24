@@ -1,0 +1,8 @@
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.0.0
+torch>=2.1.0
+transformers>=4.46.1,<4.48.0
+parler-tts @ git+https://github.com/huggingface/parler-tts.git
+soundfile>=0.12.1
+numpy>=1.26.0

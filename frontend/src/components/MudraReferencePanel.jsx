@@ -13,7 +13,7 @@ export default function MudraReferencePanel({ mudra }) {
 
       <div className="heritage-frame rounded-2xl bg-[var(--bg-elevated)] p-6 shadow-[var(--shadow-soft)]">
         <p className="text-[11px] font-semibold tracking-[0.18em] uppercase text-[var(--accent-burgundy)]">
-          Asamyutha Hasta · {mudra.datasetLabel}
+          Asamyutha Hasta
         </p>
         <h1 className="mt-1 font-serif text-3xl font-medium text-[var(--text-primary)]">
           {mudra.displayName}

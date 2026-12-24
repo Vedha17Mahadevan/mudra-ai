@@ -31,7 +31,7 @@ export default function MudraLibraryPage({ onSelectMudra, onNavigate }) {
     <section
       className="relative px-6 pt-3 pb-8 sm:pt-4 sm:pb-10 lg:px-10"
       style={{
-        backgroundImage: "url('/images/bg3.png')",
+        backgroundImage: "url('/images/bg1.png')",
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',

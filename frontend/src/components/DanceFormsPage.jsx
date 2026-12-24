@@ -1,132 +1,117 @@
 import React from 'react';
 import { ChevronRight } from 'lucide-react';
-import { GoldDivider } from './Ornaments';
+import danceFormsContent from '../data/mudra_dance_forms_content.json';
 import Breadcrumb from './Breadcrumb';
+import { LotusDecoration } from './HeritageDecorations';
 
-const DANCE_FORMS = [
-  {
-    name: 'Bharatanatyam',
-    status: 'Available',
-    description: 'A classical dance of expression, rhythm and spiritual depth.',
-    featured: true,
-    image: '/images/Bharatanatyam.png',
-  },
-  {
-    name: 'Mohiniyattam',
-    status: 'Coming Soon',
-    description: 'Graceful classical dance of Kerala known for lyrical swaying movements.',
-    featured: false,
-    image: '/images/Mohiniyattam.png',
-  },
-  {
-    name: 'Kuchipudi',
-    status: 'Coming Soon',
-    description: 'Classical dance-drama tradition blending rhythmic footwork and storytelling.',
-    featured: false,
-    image: '/images/Kuchipudi.png',
-  },
-  {
-    name: 'Odissi',
-    status: 'Coming Soon',
-    description: 'Sculptural classical dance form characterised by tribhangi posture.',
-    featured: false,
-    image: '/images/Odissi.png',
-  },
-];
+const AVAILABLE_IMAGES = {
+  bharatanatyam: '/images/Bharatanatyam.png',
+  kathak: '/images/Kathak.png',
+  kathakali: '/images/Kathakali.png',
+  kuchipudi: '/images/Kuchipudi.png',
+  manipuri: '/images/Manipuri.png',
+  mohiniyattam: '/images/Mohiniyattam.png',
+  odissi: '/images/Odissi.png',
+  sattriya: '/images/Sattriya.png',
+};
 
-export default function DanceFormsPage({ onNavigate }) {
+export default function DanceFormsPage({ onNavigate, onSelectDanceForm }) {
+  const { page, forms } = danceFormsContent;
+
   return (
     <section
-      className="relative overflow-hidden px-6 pt-4 pb-8 sm:pt-5 sm:pb-10 lg:px-10"
+      className="relative overflow-hidden bg-[#F3EBDD] px-6 pt-5 pb-14 lg:px-10"
       style={{
-        backgroundImage: "url('/images/bg3.png')",
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat',
+        backgroundImage: "url('/images/bg1.png')",
+        backgroundSize: '100% auto',
+        backgroundPosition: 'top center',
+        backgroundRepeat: 'repeat-y',
       }}
     >
-      <div className="pointer-events-none absolute inset-0 bg-[#F3EBDD]/45" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 bg-[#F3EBDD]/35" aria-hidden="true" />
 
       <div className="relative z-10 mx-auto max-w-7xl">
         <Breadcrumb
           items={[{ label: 'Home', page: 'home' }, { label: 'Explore Dance Forms' }]}
           onNavigate={onNavigate}
         />
-        <div className="text-center">
-          <p className="text-[11px] font-semibold tracking-[0.26em] uppercase text-[#8C6A2E]">
-            Indian Classical Heritage
+
+        <div className="mx-auto mt-3 max-w-3xl text-center">
+          <p className="font-['Lato',sans-serif] text-[11px] font-bold uppercase tracking-[3px] text-[#92621F]">
+            {page.subtitle}
           </p>
-          <h1 className="mt-1 font-serif text-3xl font-semibold tracking-tight text-[#39241B] sm:text-4xl">
-            Explore Dance Forms
+          <h1 className="mt-2 font-['Cormorant_Garamond',serif] text-3xl font-semibold tracking-tight text-[#59172A] sm:text-4xl lg:text-[2.65rem]">
+            {page.heading}
           </h1>
-          <GoldDivider className="mt-2.5" />
+          <div className="mx-auto mt-3 h-px w-24 bg-[#B98532]/70" aria-hidden="true" />
+          <p className="mt-4 font-['Lato',sans-serif] text-[16px] leading-[1.7] text-[#39251F]">
+            {page.intro}
+          </p>
         </div>
 
-        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {DANCE_FORMS.map(({ name, description, featured, image }) => (
-            <article
-              key={name}
-              className={`flex min-h-[300px] flex-col items-center justify-between rounded-2xl border p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
-                featured
-                  ? 'border-[#D9AE54]/70 bg-gradient-to-b from-[#481522] to-[#5B1728] text-[#FFF5E4] shadow-lg'
-                  : 'border-[#C5A15A]/45 bg-[#FFF5E4] text-[#39241B] shadow-[var(--shadow-soft)]'
-              }`}
-            >
-              <div className="flex flex-col items-center">
-                <div className="relative">
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {forms.map((form, idx) => {
+            const image = AVAILABLE_IMAGES[form.id] || null;
+            const backingClass = idx % 2 === 0 ? 'bg-[#59172A]' : 'bg-[#263D30]';
+
+            return (
+              <article
+                key={form.id}
+                onClick={() => onSelectDanceForm?.(form)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onSelectDanceForm?.(form);
+                  }
+                }}
+                className="group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#B98532]/50 bg-[#FFF3DD] shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B98532]"
+              >
+                <div className={`${backingClass} p-2.5`}>
                   <div
-                    className="pointer-events-none absolute -inset-2 rounded-t-full opacity-45 blur-md"
+                    className="aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#F7EFE0]"
                     style={{
-                      background: featured
-                        ? 'radial-gradient(circle, rgba(217,174,84,0.4) 0%, transparent 70%)'
-                        : 'radial-gradient(circle, rgba(197,161,90,0.25) 0%, transparent 70%)',
+                      border: '1px solid rgba(185, 133, 50, 0.45)',
+                      boxShadow: '0 5px 18px rgba(57, 37, 31, 0.12)',
                     }}
-                    aria-hidden="true"
-                  />
-                  <div
-                    className={`relative h-32 w-26 overflow-hidden rounded-t-full border ${
-                      featured
-                        ? 'border-[#D9AE54]/75 bg-[#3B101B]/60'
-                        : 'border-[#C5A15A]/55 bg-[#F3EBDD]/80'
-                    }`}
                   >
-                    <img
-                      src={image}
-                      alt={`${name} classical dance`}
-                      className="h-full w-full object-cover object-top"
-                    />
+                    {image ? (
+                      <img
+                        src={image}
+                        alt={`${form.name} classical dance`}
+                        className="h-full w-full object-contain p-1.5 transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                    ) : (
+                      <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#EFE3CE]/90 via-[#F7EFE0]/95 to-[#E6D5B8]/90 p-4 text-center">
+                        <LotusDecoration className="mb-2 h-8 w-8 text-[#B98532]/70" />
+                        <p className="font-['Cormorant_Garamond',serif] text-base font-semibold text-[#59172A]">
+                          {form.name}
+                        </p>
+                        <p className="text-[11px] text-[#92621F]">{form.region}</p>
+                      </div>
+                    )}
                   </div>
                 </div>
 
-                <h2 className="mt-5 font-serif text-2xl font-semibold">{name}</h2>
-
-                <p
-                  className={`mt-2 text-xs leading-relaxed ${
-                    featured ? 'text-[#FFF5E4]/85' : 'text-[#39241B]/80'
-                  }`}
-                >
-                  {description}
-                </p>
-              </div>
-
-              <div className="mt-6">
-                {featured ? (
-                  <button
-                    type="button"
-                    onClick={() => onNavigate('bharatanatyam')}
-                    className="inline-flex items-center gap-1.5 rounded-full bg-[#D9AE54] px-6 py-2 text-xs font-semibold text-[#39241B] transition-opacity hover:opacity-90"
-                  >
+                <div className="flex flex-1 flex-col p-5">
+                  <p className="font-['Lato',sans-serif] text-[10px] font-bold uppercase tracking-[2px] text-[#92621F]">
+                    {form.region}
+                  </p>
+                  <h2 className="mt-1 font-['Cormorant_Garamond',serif] text-2xl font-semibold text-[#59172A]">
+                    {form.name}
+                  </h2>
+                  <p className="mt-2 flex-1 font-['Lato',sans-serif] text-sm leading-relaxed text-[#39251F]/90">
+                    {form.intro}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 self-start rounded-full bg-[#B98532] px-4 py-1.5 font-['Lato',sans-serif] text-xs font-semibold text-[#FFF3DD] transition-colors group-hover:bg-[#A37328]">
                     Explore
                     <ChevronRight className="h-3.5 w-3.5" />
-                  </button>
-                ) : (
-                  <span className="inline-block rounded-full border border-[#C5A15A]/70 bg-[#F3EBDD] px-5 py-1.5 text-xs font-medium text-[#39241B]/75">
-                    Coming Soon
                   </span>
-                )}
-              </div>
-            </article>
-          ))}
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>
